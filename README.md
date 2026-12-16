@@ -28,7 +28,7 @@ Descarga un modelo si todavía no está instalado:
 ollama pull qwen3:4b
 ```
 
-La aplicación utiliza por defecto `http://127.0.0.1:11434`. Para cambiar la dirección, crea un archivo `.env` con:
+La aplicación utiliza por defecto `http://127.0.0.1:11434`. Para cambiar la dirección, crear un archivo `.env` con:
 
 ```env
 VITE_OLLAMA_URL=http://127.0.0.1:11434
