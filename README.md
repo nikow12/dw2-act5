@@ -1,4 +1,4 @@
-# Lumen Model Chat
+# Chat IA local
 
 Aplicación web desarrollada con Vue 3 y Vite para conversar con modelos de inteligencia artificial instalados localmente mediante Ollama.
 
